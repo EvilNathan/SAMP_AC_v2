@@ -1,3 +1,27 @@
+# SAMP_AC_v2 — Rust port (server side)
+
+Clean-room Rust rewrite of the **server side** of SAMP_AC_v2 for
+[samp-server-rust](https://github.com/NathanKanaeru/samp-rust)
+(Fase 8 plugin ABI). Written only from the original public
+`.inc`/README; the original source was not read.
+
+- API: 6 native gateway / 25 makro fungsi / 10 forward AC_On*, backward compatible with existing Pawn scripts
+  (`rust/pawn/`).
+- State/validation lives server-side in `rust/src/lib.rs`;
+  see `rust/QA-LEDGER.md` for the full native/forward ledger.
+- Honest limit: anti-cheat client BELUM seluruhnya; setter return 0, ban status UNKNOWN. Client components are out of scope for
+  the server port and are not claimed.
+
+## Credits & licence
+
+Original plugin by [Whitetigerswt](https://github.com/Whitetigerswt/SAMP_AC_v2). This fork keeps the original
+README, credits, and licence (GPL-3.0); the new Rust code in `rust/`
+is under the same licence. Part of
+[awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins),
+topic `samp-rust-plugin`.
+
+---
+
 SAMP_AC_v2
 ==========
 [![Linux Build Status](https://travis-ci.com/Whitetigerswt/SAMP_AC_v2.svg?token=ENM294yxGXvxxZbK9fRC&branch=master)](https://travis-ci.com/Whitetigerswt/SAMP_AC_v2)

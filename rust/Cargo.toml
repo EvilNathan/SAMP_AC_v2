@@ -1,0 +1,11 @@
+[package]
+name = "plugin-sampac"
+version = "0.1.0"
+edition = "2021"
+description = "Plugin SAMP_AC_v2 ditulis ulang Rust sisi server di ABI plugin Fase 8 (anti-cheat client BELUM)"
+license = "GPL-3.0-only"
+[lib]
+name = "plugin_sampac"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }
